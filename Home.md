@@ -1,0 +1,44 @@
+<p align="center">
+  <a href="https://snek.at/" target="_blank" rel="noopener noreferrer">
+    <img src="https://avatars2.githubusercontent.com/u/55870326?s=400&u=c6c7f06305ddc94747d474850fde7b2044f53838&v=4" alt="SNEK Logo" height="150">
+  </a>
+</p>
+
+<h1 align="center">Snek Jaen</h1>
+
+<p align="center">
+  This is the official jaen project of snek-at.
+  Free, sexy and cutting edge CMS framework for ReactJS.
+  <br>
+  <br>
+  <cite>"A bowl is most useful when it is empty."</cite> - Lao Tzu
+  <br>
+  <br>
+</p>
+
+## Welcome to the jaen wiki!
+### Motivation
+A CMS **should not** be the defining feature of a webapp. Neither should Ecommerce or anything other than your code. \
+ERP integration **should not** force developer to cut corners.
+
+- Jaen **does not** interfere with **your** user experience.
+- Jean **does not** challange **your** application design.
+- Jaen gives the power back to **you**.
+
+One thing and one thing only with clean and well documented interfaces.
+Customizable, extensible and open-source.
+
+### Jaen Features
+* A fast, attractive interface for authors
+* Complete control over front-end design and structure
+* Fast out of the box, cache-friendly when you need it
+* StreamField encourages flexible content without compromising structure
+* Excellent support for images and embedded content
+* Multi-site and multi-language ready
+* Powerd by blockchain and can be run for free
+
+#### Msg inspiring PPL
+Chasing ones own tail is not inspiring.
+
+#### Disclaimer
+Not for crybabies. Do not touch if you are afraid of being scratched a little.
