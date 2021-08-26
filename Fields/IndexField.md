@@ -18,25 +18,25 @@
 import {IndexField} from '@snek-at/jaen'
 
 const Section = (): JSX.Element => (
-    return(
-      <>
-        <IndexField 
-          fixedSlug="yourSlug"
-          outerElement={() => <YourHtmlTag />}
-          renderItem={(item, key, navigate) => (
-            return(
-              <>
-                <div key={key}>
-                  <button onClick={navigate}>
-                    {item.title}
-                  </button>
-                </div>
-              </>
-            )
-          )}
-          />
-      </>
-    )
+  return(
+    <>
+      <IndexField 
+        fixedSlug="yourSlug"
+        outerElement={() => <YourHtmlTag />}
+        renderItem={(item, key, navigate) => (
+          return(
+            <>
+              <div key={key}>
+                <button onClick={navigate}>
+                  {item.title}
+                </button>
+              </div>
+            </>
+          )
+        )}
+        />
+    </>
+  )
 )
 ```
 
