@@ -4,7 +4,6 @@
 * [Description](#Description)
 * [Code](#Code)
 * [Parameters](#Parameters)
-  * [name: string](#name-string)
 * [Code Sandbox](#Code-Sandbox)
 
 
@@ -28,7 +27,10 @@ const Section = ():JSX.Element => (
 ## Parameters
 
 ### **name: string**
-The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes.
+
+| Property | Type | Required | Description | Code |
+|:--------:|:----:|:--------:|-------------|:----:|
+| name | string | yes | The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. | [:small_red_triangle:](#L22) |
 
 ## Code Sandbox
 
