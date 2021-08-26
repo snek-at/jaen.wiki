@@ -1,11 +1,16 @@
 # SimpleTextField
 
 ## Table of Contents
-* [Code](#Code)
 * [Description](#Description)
+* [Code](#Code)
 * [Parameters](#Parameters)
   * [name: string](#name-string)
 * [Code Sandbox](#Code-Sandbox)
+
+
+## Description
+
+A SimpleImageField allows you to embed changeable images hosted on the ipfs.
 
 ## Code
 ```javascript
@@ -20,14 +25,10 @@ const Section = ():JSX.Element => (
 )
 ```
 
-## Description
-
-A SimpleImageField allows you to embed changeable images hosted on the ipfs.
-
 ## Parameters
 
 ### **name: string**
-The name requires you to give the field an identifier that is unique on that page. It is advisavle to use descriptive names for fetching purposes.
+The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes.
 
 ## Code Sandbox
 

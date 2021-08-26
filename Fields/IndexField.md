@@ -1,8 +1,8 @@
 # IndexField
 
 ## Table of Contents
-* [Code](#Code)
 * [Description](#Description)
+* [Code](#Code)
 * [Parameters](#Parameters)
   * [fixedSlug](#fixedSlug)
   * [outerElement](#outerElement)
@@ -12,6 +12,9 @@
     * [navigate](#navigate---void)
 * [Code Sandbox](#Code-Sandbox)
 
+
+## Description
+The IndexField provides an easy way to link to childpages of a slug or to fetch data of childpages and build cards on any page in your project. It is not possible to edit the text on these components for that job please look at our StreamField.
 
 ## Code
 ```javascript
@@ -39,9 +42,6 @@ const Section = (): JSX.Element => (
   )
 )
 ```
-
-## Description
-The IndexField provides an easy way to link to childpages of a slug or to fetch data of childpages and build cards on any page in your project. It is not possible to edit the text on these components for that job please look at our StreamField.
 
 ## Parameters
 

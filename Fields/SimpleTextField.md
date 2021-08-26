@@ -1,11 +1,17 @@
 # SimpleTextField
 
 ## Table of Contents
-* [Code](#Code)
 * [Description](#Description)
+* [Code](#Code)
 * [Parameters](#Parameters)
   * [name](#name-string)
 * [Code Sandbox](#Code-Sandbox)
+
+
+
+## Description
+
+With the help of the SimpleTextField you can add short editable text to your component.
 
 ## Code
 ```javascript
@@ -20,13 +26,10 @@ const Section = (): JSX.Element => (
 )
 ```
 
-## Description
-With the help of the SimpleTextField you can add short editable text to your component.
-
 ## Parameters
 
 ### **name: string**
-The name requires you to give the field an identifier that is unique on that page. It is advisavle to use descriptive names for fetching purposes.
+The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes.
 
 ## Code Sandbox
 

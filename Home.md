@@ -34,7 +34,6 @@ Customizable, extensible and open-source.
 * Fast out of the box, cache-friendly when you need it
 * StreamField encourages flexible content without compromising structure
 * Excellent support for images and embedded content
-* Multi-site and multi-language ready
 * Powerd by blockchain and can be run for free
 
 #### Msg inspiring PPL
