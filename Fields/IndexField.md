@@ -7,9 +7,9 @@
   * [fixedSlug](#fixedSlug)
   * [outerElement](#outerElement)
   * [renderItem](#renderItem)
-    * [item](#item:%20object)
-    * [key](#key:%20number)
-    * [navigate](#navigate:%20()%20=>%20void)
+    * [item](#item-object)
+    * [key](#key-number)
+    * [navigate](#navigate---void)
 * [Code Sandbox](#Code-Sandbox)
 
 

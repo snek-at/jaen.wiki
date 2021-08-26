@@ -4,7 +4,7 @@
 * [Code](#Code)
 * [Description](#Description)
 * [Parameters](#Parameters)
-  * [name](#name:%20string)
+  * [name](#name-string)
 * [Code Sandbox](#Code-Sandbox)
 
 ## Code
