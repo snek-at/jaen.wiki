@@ -28,9 +28,9 @@ const Section = ():JSX.Element => (
 
 ### **name: string**
 
-| Property | Type | Required | Description | Code |
-|:--------:|:----:|:--------:|-------------|:----:|
-| name | string | yes | The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. | [:small_red_triangle:](#L22) |
+| Property | Type | Required | Description |
+|:--------:|:----:|:--------:|-------------|
+| name | string | yes | The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. |
 
 ## Code Sandbox
 
