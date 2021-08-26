@@ -1,9 +1,23 @@
 # IndexField
 
+## Table of Contents
+* [Code](#Code)
+* [Description](#Description)
+* [Parameters](#Parameters)
+  * [fixedSlug](#fixedSlug)
+  * [outerElement](#outerElement)
+  * [renderItem](#renderItem)
+    * [item](#item:-object)
+    * [key](#key:-number)
+    * [navigate](#navigate:-()-=>-void)
+* [Code Sandbox](#Code-Sandbox)
+
+
+## Code
 ```javascript
 import {IndexField} from '@snek-at/jaen'
 
-const Section = ():JSX.Element => (
+const Section = (): JSX.Element => (
     return(
       <>
         <IndexField 
@@ -24,11 +38,10 @@ const Section = ():JSX.Element => (
       </>
     )
 )
-
 ```
 
 ## Description
-The IndexField provides an easy way to link to childpages of a slug or to fetch data of childpages and build cards on any page in your project.
+The IndexField provides an easy way to link to childpages of a slug or to fetch data of childpages and build cards on any page in your project. It is not possible to edit the text on these components for that job please look at our StreamField.
 
 ## Parameters
 
@@ -37,7 +50,8 @@ The IndexField provides an easy way to link to childpages of a slug or to fetch 
 ```javascript
 fixedSlug={"yourSlug"}
 ```
-The fixedSlug property allows you to decide which pages children are used for the IndexField.
+
+The fixedSlug property is not required. If it is not specified the IndexField will take the children of the current page. It allows you to decide which pages children are used.
 
 ### outerElement
 
