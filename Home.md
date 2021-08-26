@@ -45,5 +45,6 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 
 ### Fields
 
-#### [**IndexField**](./Fields/IndexField)
-#### [**SimpleTextField**](./Fields/SimpleTextField)
+#### [**IndexField**](Fields/IndexField.md)
+#### [**SimpleTextField**](Fields/SimpleTextField.md)
+#### [**SimpleImageField**](Fields/SimpleImageField.md)
