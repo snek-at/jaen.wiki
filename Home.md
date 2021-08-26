@@ -46,5 +46,5 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 ### Fields
 
 #### [**IndexField**](https://github.com/snek-at/jaen/wiki/IndexField)
-#### [**SimpleTextField**](https://github.com/snek-at/jaen/wik/SimpleTextField)
+#### [**SimpleTextField**](https://github.com/snek-at/jaen/wiki/SimpleTextField)
 #### [**SimpleImageField**](https://github.com/snek-at/jaen/wiki/SimpleImageField)
