@@ -10,7 +10,7 @@
 
 ## Description
 
-The ImageField is your Jaen-option for images that need to be styled or positioned. As in the SimpleImageField you will embed a image hosted on the ipfs.
+The ImageField is your Jaen-option for images that need to be styled or positioned. As with the SimpleImageField you will embed an image hosted on the ipfs.
 
 ## Code
 ```javascript
