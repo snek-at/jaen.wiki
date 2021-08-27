@@ -8,7 +8,7 @@
 
 ## Description
 
-Jaen StreamFields enable you to integrate editable [blocks](https://github.com/snek-at/jaen/wiki/blocks) and to use as many of them as you like. In order to use this field you are required to build a block. You can find an example of a block below.
+Jaen StreamFields enable you to integrate editable [blocks](https://github.com/snek-at/jaen/wiki/Blocks) and to use as many of them as you like. In order to use this field you are required to build a block. You can find an example of a block below.
 
 ## Code
 ```javascript
@@ -34,7 +34,7 @@ const Component = (): JSX.Element => (
 | Property | Type | Required | Description |
 |:--------:|:----:|:--------:|-------------|
 | name | string | yes | The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. |
-| blocks | array | yes | With the blocks array you can decide which [blocks](https://github.com/snek-at/jaen/wiki/blocks) will be in the streamfield. If you add multiple blocks you will get a dropdown menu to choose which block you want to add. |
+| blocks | array | yes | With the blocks array you can decide which [blocks](https://github.com/snek-at/jaen/wiki/Blocks) will be in the streamfield. If you add multiple blocks you will get a dropdown menu to choose which block you want to add. |
 | reverseOrder | boolean | no | With the reverseOrder parameter you can decide whether you want to have the blocks first in first out (`false`) or first in last out (`true`). |
 
 ## Code Sandbox
