@@ -49,3 +49,4 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 #### [**SimpleImageField**](https://github.com/snek-at/jaen/wiki/SimpleImageField)
 #### [**SimpleRichTextField**](https://github.com/snek-at/jaen/wiki/SimpleRichTextField)
 #### [**ImageField**](https://github.com/snek-at/jaen/wiki/ImageField)
+#### [**SimplePdfField**](https://github.com/snek-at/jaen/wiki/SimplePdfField)
