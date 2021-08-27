@@ -1,5 +1,3 @@
-# SimpleTextField
-
 ## Table of Contents
 * [Description](#Description)
 * [Code](#Code)
@@ -7,7 +5,7 @@
 
 ## Description
 
-The Block is the keystone of the StreamField. With the help of blocks you can build complex React-Components with editable content.
+The Block is the keystone of the [StreamField](https://github.com/snek-at/jaen/wiki/StreamField). With the help of blocks you can build complex React-Components with editable content.
 
 ## Code
 ```javascript
@@ -25,10 +23,9 @@ type BlockType = {
   text: string
   }
 
-const Block: BC<BlockType> = ({
-  fieldOptions,
-  streamFieldWidth
-}) => {
+const Block: BC<BlockType> = (
+  fieldOptions
+) => {
   const blocks = prepareBlocks<BlockType>(Block, fieldOptions)
 
   return (

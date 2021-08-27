@@ -1,5 +1,3 @@
-# StreamField
-
 ## Table of Contents
 * [Description](#Description)
 * [Code](#Code)
