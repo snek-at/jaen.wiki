@@ -16,7 +16,7 @@ With the help of the SimpleTextField you can add short editable text to your com
 ```javascript
 import {SimpleTextField} from '@snek-at/jaen'
 
-const Section = (): JSX.Element => (
+const Component = (): JSX.Element => (
   return(
     <>
       <SimpleTextField name="sectiontext" />

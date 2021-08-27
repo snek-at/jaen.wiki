@@ -15,7 +15,7 @@ A SimpleImageField allows you to embed changeable images hosted on the ipfs.
 ```javascript
 import {SimpleImageField} from '@snek-at/jaen'
 
-const Section = (): JSX.Element => (
+const Component = (): JSX.Element => (
   return(
     <>
       <SimpleImageField name="sectionimage" />

@@ -16,7 +16,7 @@ With the help of the SimpleRichTextField you can add editable RichTextFields to 
 ```javascript
 import {SimpleRichTextField} from '@snek-at/jaen'
 
-const Section = (): JSX.Element => (
+const Component = (): JSX.Element => (
   return(
     <>
       <SimpleRichTextField name="sectionrichtext" />

@@ -15,7 +15,7 @@ The IndexField provides an easy way to link to childpages of a slug or to fetch 
 ```javascript
 import {IndexField} from '@snek-at/jaen'
 
-const Section = (): JSX.Element => (
+const Component = (): JSX.Element => (
   return(
     <>
       <IndexField 
