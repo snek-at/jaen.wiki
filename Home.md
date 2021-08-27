@@ -7,7 +7,7 @@
 <h1 align="center">Snek Jaen</h1>
 
 <p align="center">
-  This is the official jaen project of snek-at.
+  This is the official jaen project provided by snek.at.
   Free, sexy and cutting edge CMS framework for ReactJS.
   <br>
   <br>
@@ -63,3 +63,5 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 
 - [IndexField](https://github.com/snek-at/jaen/wiki/IndexField)
 - [StreamField](https://github.com/snek-at/jaen/wiki/StreamField)
+
+### [Blocks](https://github.com/snek-at/jaen/wiki/Blocks)
