@@ -72,4 +72,4 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 
 Jaen has been tested and is compatible with Chakra-UI. <br />
 MDB4 doesn't work properly because it runs on React 16 but we require React 17. If you are using MDB4 it might be time to upgrade to MDB5. <br />
-If you run into issues with any frameworks please let us know.
+If you run into issues with any frameworks please [let us know](https://github.com/snek-at/jaen/issues).
