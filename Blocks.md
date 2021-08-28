@@ -8,7 +8,7 @@
 The Block is the keystone of the [StreamField](https://github.com/snek-at/jaen/wiki/StreamField). With the help of blocks you can build complex React-Components with editable content.
 
 ## Code
-```javascript
+```typescript
 import {
   BC,
   prepareBlocks,
@@ -21,11 +21,10 @@ type BlockType = {
   title: string
   extra: string
   text: string
-  }
+  image: string
+}
 
-const Block: BC<BlockType> = (
-  fieldOptions
-) => (
+const Block: BC<BlockType> = ({fieldOptions}) => {
   const blocks = prepareBlocks<BlockType>(Block, fieldOptions)
 
   return (
@@ -38,7 +37,7 @@ const Block: BC<BlockType> = (
       </div>
     </>
   )
-)
+}
 
 Block.BlockType = 'Block'
 Block.BlockFields = {
