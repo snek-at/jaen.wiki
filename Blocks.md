@@ -8,7 +8,7 @@
 The Block is the keystone of the [StreamField](https://github.com/snek-at/jaen/wiki/StreamField). With the help of blocks you can build complex React-Components with editable content.
 
 ## Code
-```typescript
+```tsx
 import {
   BC,
   prepareBlocks,
