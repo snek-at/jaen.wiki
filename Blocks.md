@@ -31,7 +31,7 @@ const Block: BC<BlockType> = (
   return (
     <>
       <div className="card">
-        <h1>{title}</h1>
+        <h1>{blocks['title'}</h1>
         {blocks['text']}
         {blocks['image']}
         {blocks['extra']}
