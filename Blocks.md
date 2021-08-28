@@ -25,7 +25,7 @@ type BlockType = {
 
 const Block: BC<BlockType> = (
   fieldOptions
-) => {
+) => (
   const blocks = prepareBlocks<BlockType>(Block, fieldOptions)
 
   return (
@@ -38,7 +38,7 @@ const Block: BC<BlockType> = (
       </div>
     </>
   )
-}
+)
 
 Block.BlockType = 'Block'
 Block.BlockFields = {
