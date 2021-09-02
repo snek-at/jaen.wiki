@@ -8,46 +8,35 @@
 The Block is the keystone of the [StreamField](https://github.com/snek-at/jaen/wiki/StreamField). With the help of blocks you can build complex React-Components with editable content.
 
 ## Code
-```tsx
-import {
-  BC,
-  prepareBlocks,
-  ImageField,
-  EditableField,
-  RichTextField
-} from '@snek-at/jaen'
+```javascript
+import {blocks, fields} from '@snek-at/jaen-pages'
+import {ImageType} from '@snek-at/jaen-pages/src/containers/JaenImage'
 
 type BlockType = {
-  title: string
-  extra: string
-  text: string
-  image: string
+  cardtitle: string,
+  cardimg: ImageType
 }
 
-const Block: BC<BlockType> = ({fieldOptions}) => {
-  const blocks = prepareBlocks<BlockType>(Block, fieldOptions)
-
+const CardBlock: blocks.BC<BlockType> = ({values}) => 
   return (
-    <>
-      <div className="card">
-        <h1>{blocks['title']}</h1>
-        {blocks['text']}
-        {blocks['image']}
-        {blocks['extra']}
-      </div>
-    </>
+    <div className="card">
+      <h1>{values.cardtitle}</h1>
+      {values.cardimg}
+    </div>
   )
 }
 
-Block.BlockType = 'Block'
-Block.BlockFields = {
-  image: ImageField,
-  title: EditableField,
-  extra: EditableField,
-  text: RichTextField
+CardBlock.BlockType = 'CardBlock'
+CardBlock.BlockFields = {
+  image: fields.ImageField,
+  title: fields.TextField
+}
+CardBlock.defaultValues = {
+  cardtitle: 'This is your title.',
+  cardimg: {src: 'path/to/img', alt: 'yourAlt', title: 'yourTitle'}
 }
 
-export default Block
+export default CardBlock
 ```
 
 ## Code Sandbox
