@@ -8,22 +8,19 @@
 
 ## Description
 
-The ImageField is your Jaen-option for images that need to be styled or positioned. As with the SimpleImageField you will embed an image hosted on the ipfs.
+The ImageField is your Jaen-option for embedding images hosted on the ipfs.
 
 ## Code
 ```javascript
 
-import {ImageField} from '@snek-at/jaen'
+import {fields} from '@snek-at/jaen-pages'
 
 const Component = (): JSX.Element => {
   return (
-    <>
-      <ImageField
-        fieldOptions={{fieldName: "fieldname"}}
-        imageClassName="classname"
-        imageStyle={{your: 'css', more: 'css'}}
+      <fields.ImageField
+        fieldName="componentimg"
+        initValue={{src: "./path/to/image", title: "imagetitle", alt: "imagealt"}}
       />
-    </>
   )
 }
 
@@ -33,10 +30,8 @@ const Component = (): JSX.Element => {
 
 | Property | Type | Required | Description |
 |:--------:|:----:|:--------:|-------------|
-| fieldOptions | object | yes | In the fieldOptions you can name your field with the fieldName key. |
-| imageClassName | string | no | Choose your images className to style it with css. |
-| imageStyle | object | no | Style your image directly. This option is preferable to the imageClassName if you only want to style a single image. |
-
+| fieldName | string | yes | The fieldName requires you to name your field. The name has to be unique on the page. It is advisable to use descriptive names. |
+| initValue | ImageType | yes | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and title. |
 ## Code Sandbox
 
 WIP
