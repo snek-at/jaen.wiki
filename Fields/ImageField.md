@@ -31,7 +31,7 @@ const Component = (): JSX.Element => {
 | Property | Type | Required | Description |
 |:--------:|:----:|:--------:|-------------|
 | fieldName | string | yes | The fieldName requires you to name your field. The name has to be unique on the page. It is advisable to use descriptive names. |
-| initValue | ImageType | yes | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and title. |
+| initValue | object<ImageType> | yes | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and title. |
 ## Code Sandbox
 
 WIP
