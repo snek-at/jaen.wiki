@@ -34,4 +34,4 @@ const Component = (): JSX.Element => {
 | initValue | object<ImageType> | yes | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and title. |
 ## Code Sandbox
 
-WIP
+[Check the ImageField out (Replit)](https://replit.com/@kleberbaum/Jaen-ImageField-Example?v=1)
