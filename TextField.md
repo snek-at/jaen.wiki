@@ -15,7 +15,7 @@ It requires you to give it a fieldName and an initValue.
 ```javascript
 import {fields} from '@snek-at/jaen-pages'
 
-const Component = (): JSX.Element => (
+const Component = (): JSX.Element => {
   return(
       <SimpleTextField
         fieldName="sectiontext"
@@ -23,7 +23,7 @@ const Component = (): JSX.Element => (
         rtf={true}
       />
   )
-)
+}
 ```
 
 ## Parameters
