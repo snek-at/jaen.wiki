@@ -36,4 +36,4 @@ const Component = (): JSX.Element => {
 
 ## Code Sandbox
 
-WIP
+[Check the TextField out (Replit)](https://replit.com/@kleberbaum/Jaen-TextField-Example?v=1)
