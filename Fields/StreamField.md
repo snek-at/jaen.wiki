@@ -59,6 +59,7 @@ export default HomePage
 | fieldName | string | yes | The name requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. |
 | blocks | array | yes | With the blocks array you can decide which [blocks](https://github.com/snek-at/jaen/wiki/Blocks) will be in the streamfield. If you add multiple blocks you will get a dropdown menu to choose which block you want to add. |
 | reverseOrder | boolean | no | With the reverseOrder parameter you can decide whether you want to have the blocks first in first out (`false`) or first in last out (`true`). |
+| initValue | object | yes | With the help of the initValue you can set a default value for your StreamField |
 
 ## Code Sandbox
 
