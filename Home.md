@@ -45,19 +45,9 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 ### Fields
 
 
-#### **Text**
+#### [**TextField**](https://github.com/snek-at/jaen/wiki/TextField)
 
-- [SimpleTextField](https://github.com/snek-at/jaen/wiki/SimpleTextField)
-- [SimpleRichTextField](https://github.com/snek-at/jaen/wiki/SimpleRichTextField)
-
-#### **Image**
-
-- [SimpleImageField](https://github.com/snek-at/jaen/wiki/SimpleImageField)
-- [ImageField](https://github.com/snek-at/jaen/wiki/ImageField)
-
-#### **File**
-
-- [SimplePdfField](https://github.com/snek-at/jaen/wiki/SimplePdfField)
+#### [**ImageField**](https://github.com/snek-at/jaen/wiki/ImageField)
 
 #### **Component**
 
