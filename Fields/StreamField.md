@@ -6,7 +6,7 @@
 
 ## Description
 
-Jaen StreamFields enable you to integrate editable [blocks](https://github.com/snek-at/jaen/wiki/Blocks) and to use as many of them as you like. In order to use this field you are required to build a block. You can find an example of a block below.
+Jaen StreamFields enable you to integrate editable [blocks](https://github.com/snek-at/jaen/wiki/Blocks) and to use as many of them as you like. In order to use this field you are required to build a block. You can find an example of a block [here](https://github.com/snek-at/jaen/wiki/Blocks).
 
 ## Code
 ```javascript
