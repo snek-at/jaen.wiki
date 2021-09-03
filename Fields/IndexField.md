@@ -1,15 +1,17 @@
 ## Table of Contents
-* [Description](#Description)
-* [Code](#Code)
-* [Parameters](#Parameters)
-  * [renderItem](#renderItem)
-* [Code Sandbox](#Code-Sandbox)
 
+- [Description](#Description)
+- [Code](#Code)
+- [Parameters](#Parameters)
+  - [onRender](#renderItem)
+- [Code Sandbox](#Code-Sandbox)
 
 ## Description
+
 The IndexField provides an easy way to link to childpages of a slug or to fetch data of childpages and build cards on any page in your project. It is not possible to edit the text on these components for that job please look at our StreamField.
 
 ## Code
+
 ```javascript
 import {fields} from '@snek-at/jaen-pages'
 import {JaenTemplate} from '@snek-at/jaen-pages/src/types'
@@ -33,17 +35,16 @@ export default HomePage
 
 ## Parameters
 
-| Property | Type | Required | Description |
-|:--------:|:----:|:--------:|-------------|
-| fixedSlug | string | no | If fixedSlug is not specified the IndexField will take the children of the current page. It allows you to decide which pages children are used. |
-| onRender | function | yes | renderItem allows you to build React-Components of any kind.|
+| Property  |   Type   | Required | Description                                                                                                                                     |
+| :-------: | :------: | :------: | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| fixedSlug |  string  |    no    | If fixedSlug is not specified the IndexField will take the children of the current page. It allows you to decide which pages children are used. |
+| onRender  | function |   yes    | onRender allows you to build React-Components of any kind.                                                                                      |
 
-### renderItem
+### onRender
 
-| Property | Type | Description |
-|:--------:|:----:|-------------|
-| page | object | The page property gives you the page data including childpages in the form of an object |
-
+| Property |  Type  | Description                                                                             |
+| :------: | :----: | --------------------------------------------------------------------------------------- |
+|   page   | object | The page property gives you the page data including childpages in the form of an object |
 
 ## Code Sandbox
 
