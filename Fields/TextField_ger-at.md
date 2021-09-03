@@ -1,11 +1,11 @@
-## Table of Contents
+## Inhaltsverzeichnis
 
-- [Beschreibung](#Description)
+- [Beschreibung](#beschreibung)
 - [Code](#Code)
-- [Parameter](#Parameters)
+- [Parameter](#Parameter)
 - [Code Sandbox](#Code-Sandbox)
 
-## Description
+## Beschreibung
 
 Das TextField ist dazu da, um editierbare Texte auf Ihre Webseite zu bringen.
 Es benötigt einen fieldName und ein initValue.
@@ -26,7 +26,7 @@ const Component = (): JSX.Element => {
 };
 ```
 
-## Parameters
+## Parameter
 
 | Parameter |   Art   | Erforderlich | Beschreibung                                                                                                                                                                 |
 | :-------: | :-----: | :----------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
