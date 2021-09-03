@@ -1,6 +1,6 @@
 ## Inhaltsverzeichnis
 
-- [Beschreibung](#bschreibung)
+- [Beschreibung](#beschreibung)
 - [Code](#Code)
 - [Parameter](#Parameter)
 - [Code Sandbox](#Code-Sandbox)
