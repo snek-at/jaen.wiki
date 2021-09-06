@@ -17,7 +17,7 @@ import { fields } from "@snek-at/jaen-pages";
 
 const Component = (): JSX.Element => {
   return (
-    <fields.SimpleTextField
+    <fields.TextField
       fieldName="sectiontext"
       initValue="<p>Your default text</p>"
       rtf={true}
