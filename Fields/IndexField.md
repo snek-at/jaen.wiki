@@ -13,8 +13,7 @@ The IndexField provides an easy way to link to childpages of a slug or to fetch 
 ## Code
 
 ```javascript
-import {fields} from '@snek-at/jaen-pages'
-import {JaenTemplate} from '@snek-at/jaen-pages/src/types'
+import {fields, JaenTemplate} from '@snek-at/jaen-pages'
 
 const HomePage: JaenTemplate = () => {
   return (
