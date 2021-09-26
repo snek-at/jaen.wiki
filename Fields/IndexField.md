@@ -36,6 +36,7 @@ export default Component
 
 | Property  |   Type   | Required | Description                                                                                                                                     |
 | :-------: | :------: | :------: | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| fieldName | string | yes | The fieldName requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. |
 | fixedSlug |  string  |    no    | If fixedSlug is not specified the IndexField will take the children of the current page. It allows you to decide which pages children are used. |
 | onRender  | function |   yes    | onRender allows you to build React-Components of any kind.                                                                                      |
 
