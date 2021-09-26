@@ -14,18 +14,19 @@ The ImageField is your Jaen-option for embedding images hosted on the ipfs.
 ```javascript
 import { fields } from "@snek-at/jaen-pages";
 
-const Component = (): JSX.Element => {
+const Component = () => {
   return (
     <fields.ImageField
-      fieldName="componentimg"
+      fieldName="component-img"
       initValue={{
-        src: "./path/to/image",
-        title: "imagetitle",
-        alt: "imagealt",
+        src: 'https://your.source',
+        alt: 'imagealt'
       }}
     />
-  );
-};
+  )
+}
+
+export default Component
 ```
 
 ## Parameters
@@ -33,7 +34,7 @@ const Component = (): JSX.Element => {
 | Property  |  Type  | Required | Description                                                                                                                                                          |
 | :-------: | :----: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | fieldName | string |   yes    | The fieldName requires you to name your field. The name has to be unique on the page. It is advisable to use descriptive names.                                      |
-| initValue | object |   yes    | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and title. `{src: string, title: string, alt: string}` |
+| initValue | object |   yes    | The initValue requires you to set a default image. For this purpose you have an object with the keys src, alt and optionally title. `{src: string, title: string, alt: string}` |
 
 ## Code Sandbox
 
