@@ -18,6 +18,7 @@ import {fields} from '@snek-at/jaen-pages'
 const Component = () => {
   return (
     <fields.IndexField
+      fieldName="component-indexfield"
       fixedSlug={'pageId'}
       onRender={(page) => {
         return(
