@@ -27,9 +27,8 @@ const Component = () => {
   )
 }
 
-HomePage.TemplateName = "HomePage"
 
-export default HomePage
+export default Component
 ```
 
 ## Parameters
