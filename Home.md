@@ -52,7 +52,8 @@ Not for crybabies. Do not touch if you are afraid of being scratched a little.
 #### **Component**
 
 - [IndexField](https://github.com/snek-at/jaen/wiki/IndexField)
-- [StreamField](https://github.com/snek-at/jaen/wiki/StreamField)
+- [BlockContainer](https://github.com/snek-at/jaen/wiki/BlockContainer)
+- [ChoiceField](https://github.com/snek-at/jaen/wiki/ChoiceField)
 
 ### [Blocks](https://github.com/snek-at/jaen/wiki/Blocks)
 
