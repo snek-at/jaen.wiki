@@ -15,7 +15,7 @@ It requires you to give it a fieldName and an initValue.
 ```javascript
 import {fields} from '@snek-at/jaen-pages'
 
-const Component = (): JSX.Element => {
+const Component = () => {
   return(
       <fields.TextField
         fieldName="sectiontext"
@@ -24,6 +24,8 @@ const Component = (): JSX.Element => {
       />
   )
 }
+
+export default Component
 ```
 
 ## Parameters
