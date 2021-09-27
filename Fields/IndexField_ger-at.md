@@ -20,10 +20,11 @@ const Component = () => {
     <fields.IndexField
       fieldName="component-indexfield"
       fixedSlug={'pageId'}
-      onRender={(page) => (
+      onRender={(page) => {
         return(
 	  [...]
 	)
+      }}
     />
   )
 }
