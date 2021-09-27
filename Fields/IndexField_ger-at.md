@@ -14,11 +14,11 @@ Das IndexField ermöglicht es Ihnen die Daten Ihrer Unterseiten für Knöpfe usw
 
 ```javascript
 import {fields} from '@snek-at/jaen-pages'
-import {JaenTemplate} from '@snek-at/jaen-pages/src/types'
 
-const HomePage: JaenTemplate = () => {
+const Component = () => {
   return (
     <fields.IndexField
+      fieldName="component-indexfield"
       fixedSlug={'pageId'}
       onRender={(page) => (
         return(
@@ -28,9 +28,7 @@ const HomePage: JaenTemplate = () => {
   )
 }
 
-HomePage.TemplateName = "HomePage"
-
-export default HomePage
+export default Component
 ```
 
 ## Parameter
