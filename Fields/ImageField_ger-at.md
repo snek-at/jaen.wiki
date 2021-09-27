@@ -7,7 +7,7 @@
 
 ## Beschreibung
 
-Das ImageField ist die Jaen Option zum Einbetten von Bildern die auf der IPFS gehostet werden.
+Das ImageField ist die Jaen Option zum Einbetten von Bildern, die auf der IPFS gehostet werden.
 
 ## Code
 
@@ -19,9 +19,8 @@ const Component = (): JSX.Element => {
     <fields.ImageField
       fieldName="componentimg"
       initValue={{
-        src: "./path/to/image",
-        title: "imagetitle",
-        alt: "imagealt",
+        src: "https://your.source",
+        alt: "imagealt"
       }}
     />
   );
@@ -33,7 +32,7 @@ const Component = (): JSX.Element => {
 | Parameter |  Art   | Erforderlich | Beschreibung                                                                                                                                                                  |
 | :-------: | :----: | :----------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | fieldName | string |      Ja      | Der fieldName wird genutzt um dem Feld einen Namen zu geben. Der Name sollte beschreibend sein, um die Abfrage der Daten für Sie zu erleichtern.                              |
-| initValue | object |      Ja      | initValue erlaubt es Ihnen dem Feld einen initialen Wert zu geben, der auf der Seit ist, wenn sie noch nicht editiert worden ist. `{src: string, title: string, alt: string}` |
+| initValue | object |      Ja      | initValue erlaubt es Ihnen dem Feld einen initialen Wert zu geben, der auf der Seit ist, wenn sie noch nicht editiert worden ist. Der Title ist optional. `{src: string, title: string, alt: string}` |
 
 ## Code Sandbox
 
