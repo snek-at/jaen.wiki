@@ -15,15 +15,17 @@ Es benötigt einen fieldName und ein initValue.
 ```javascript
 import { fields } from "@snek-at/jaen-pages";
 
-const Component = (): JSX.Element => {
+const Component = () => {
   return (
     <fields.TextField
       fieldName="sectiontext"
       initValue="<p>Your default text</p>"
       rtf={true}
     />
-  );
-};
+  )
+}
+
+export default Component
 ```
 
 ## Parameter
