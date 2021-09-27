@@ -35,6 +35,7 @@ export default Component
 
 | Parameter |   Art    | Erforderlich | Beschreibung                                                                                     |
 | :-------: | :------: | :----------: | ------------------------------------------------------------------------------------------------ |
+| fieldName | string  |      Ja      | Der fieldName wird genutzt um dem Feld einen Namen zu geben. Der Name sollte beschreibend sein, um die Abfrage der Daten für Sie zu erleichtern.                             |
 | fixedSlug |  string  |     Nein     | Mit dem fixedSlug können Sie entscheiden von welcher Seite Sie die Unterseiten verwenden wollen. |
 | onRender  | function |      Ja      | onRender erlaubt es Ihnen React Komponenten zu bauen.                                            |
 
