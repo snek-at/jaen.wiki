@@ -14,7 +14,7 @@ Das ImageField ist die Jaen Option zum Einbetten von Bildern, die auf der IPFS g
 ```javascript
 import { fields } from "@snek-at/jaen-pages";
 
-const Component = (): JSX.Element => {
+const Component = () => {
   return (
     <fields.ImageField
       fieldName="componentimg"
@@ -23,8 +23,10 @@ const Component = (): JSX.Element => {
         alt: "imagealt"
       }}
     />
-  );
-};
+  )
+}
+
+export default Component
 ```
 
 ## Parameter
