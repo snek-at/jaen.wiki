@@ -56,7 +56,7 @@ export default Component
 | fieldName | string | yes | The fieldName requires you to give the field an identifier that is unique on that page. It is advisable to use descriptive names for fetching purposes. |
 | options | string[] | yes | In the options field you define the options your user has. |
 | onRender  | function |   yes    | onRender allows you to build React-Components of any kind. |                                                                               
-
+| onRenderPopover | function or null | yes | onRenderPopOver allows you to build a custom popover for the administrator of the page to select the options. If you don't require a popover just set it to null. | 
 ### onRender
 
 | Property |  Type  | Description                                                                             |
