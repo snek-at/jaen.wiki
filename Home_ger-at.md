@@ -54,7 +54,8 @@ Nichts für schwache Nerven. Wenn Sie sich dazu entscheiden Jaen zu nutzen, kön
 #### **Component**
 
 - [IndexField](https://github.com/snek-at/jaen/wiki/IndexField_ger-at)
-- [StreamField](https://github.com/snek-at/jaen/wiki/StreamField_ger-at)
+- [BlockContainer](https://github.com/snek-at/jaen/wiki/BlockContainer_ger-at)
+- [ChoiceField](https://github.com/snek-at/jaen/wiki/ChoiceField_ger-at)
 
 ### [Blocks](https://github.com/snek-at/jaen/wiki/Blocks_ger-at)
 
