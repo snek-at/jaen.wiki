@@ -31,6 +31,28 @@ HomePage.TemplateName = 'HomePage'
 
 export default HomePage
 ```
+##### Chakra UI Wrap Example
+
+This example displays five boxes of varying colors with a 1 rem space between them in a flex that goes into the next row if the content is too wide. It also centers the boxes. 
+
+```javascript
+import {Wrap, Box} from '@chakra-ui/react'
+import {fields} from '@snek-at/jaen-pages'
+
+
+const Component = () => {
+  return(
+    <Wrap spacing="1rem" justify="center">
+      <Box boxSize="300px" bg="red"/>
+      <Box boxSize="300px" bg="teal"/>
+      <Box boxSize="300px" bg="orange"/>
+      <Box boxSize="300px" bg="blue"/>
+      <Box boxSize="300px" bg="green"/>
+    </Wrap>
+  )
+}
+
+```
 
 ## Parameters
 
