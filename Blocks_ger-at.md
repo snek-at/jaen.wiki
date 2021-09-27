@@ -6,39 +6,36 @@
 
 ## Beschreibung
 
-Der Block ist der Baustein, der das [StreamField](https://github.com/snek-at/jaen/wiki/StreamField) ermöglicht. Mithilfe von Blöcken können Sie komplexe editierbate React Komponenten bauen.
+Der Block ist der Baustein, der das [StreamField](https://github.com/snek-at/jaen/wiki/StreamField) ermöglicht. Mithilfe von Blöcken können Sie komplexe editierbate React Komponenten bauen. Im Block sind alle Jaen Felder erlaubt.
 
 ## Code
 
 ```javascript
-import { blocks, fields } from "@snek-at/jaen-pages";
-import { ImageType } from "@snek-at/jaen-pages/src/containers/JaenImage";
+import {JaenBlock, fields} from '@snek-at/jaen-pages'
 
-type BlockType = {
-  cardtitle: string,
-  cardimg: ImageType,
-};
-
-const CardBlock: blocks.BC<BlockType> = ({ values }) => {
+const CardBlock: JaenBlock = () => {
   return (
     <div className="card">
-      <h1>{values.cardtitle}</h1>
-      {values.cardimg}
+      <h1>
+      	<fields.TextField 
+      	  fieldName="blocktext"
+	  initValue="<p>this is your heading</p>"
+	  rtf={false}
+	/>
+      </h1>
+      <fields.ImageField 
+        fieldName="blockimage"
+	initValue={{src: 'https://your.source', alt: 'yourAlt'}}
+	style={{width: '300px', heigth: '180px'}}
+      />
     </div>
-  );
-};
+  )
+}
 
-CardBlock.BlockType = "CardBlock";
-CardBlock.BlockFields = {
-  image: fields.ImageField,
-  title: fields.TextField,
-};
-CardBlock.defaultValues = {
-  cardtitle: "This is your title.",
-  cardimg: { src: "path/to/img", alt: "yourAlt", title: "yourTitle" },
-};
+CardBlock.BlockName = 'CardBlock'
+CardBlock.BlockDisplayName = 'Card'
 
-export default CardBlock;
+export default CardBlock
 ```
 
 ## Code Sandbox
