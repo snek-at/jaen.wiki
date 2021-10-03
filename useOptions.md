@@ -81,9 +81,11 @@ export default withRedux(LightBox)
 Confused? Don't worry we will look through the example in more detail.
 
 After the imports in which `withRedux` and `useOptions` are again included we start by defining our props. Because the previewImage prop is a ImageField we have to set it to React.ReactNode.
+
 Next we use Emotion to style our image. In this case we define the cursor the be 'normal' if someone is editing and to be 'zoom-in' otherwise. We also define a filter for the image for the enduser scenario (we increase the brightness of the image).
 After the styling the [Chakra UI useDisclosure](https://chakra-ui.com/docs/hooks/use-disclosure) hook is used.
 We also get our isEditing boolean from the useOptions hook and we define togglePreview to only toggle the state of isOpen when isEditing is false.
+
 Now we use our styled Box and wrap the children (an ImageField) in it.
 Next a Chakar UI modal is used in order to display the onClick(full view) image.
 In the end we export the LightBox after passing it to the withRedux function.
