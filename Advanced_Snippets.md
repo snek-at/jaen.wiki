@@ -44,7 +44,7 @@ const Component = () => {
 }
 ```
 
-The second example we picked is a ChoiceField without a popover using [jaenversters Chakra-UI-Steps](https://github.com/jeanverster/chakra-ui-steps).
+The second example we picked is a ChoiceField without a popover using [jaenverster's Chakra-UI-Steps](https://github.com/jeanverster/chakra-ui-steps).
 
 ```javascript
 import {fields} from '@snek-at/jaen-pages'
