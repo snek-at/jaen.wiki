@@ -82,7 +82,7 @@ const Component = () => {
 
 ### LightBox
 
-This is a simple Chakra-UI Jaen LightBox.
+This is a simple Chakra-UI Jaen LightBox. For this to work you have to pass it a ImageField as previewImage and also as child. Keep in mind that these ImageFields must have the same fieldName.
 
 ```javascript
 import {
