@@ -22,7 +22,7 @@ const HiddenComponent = () => {
 export default withRedux(HiddenComponent)
 ```
 
-First you are required to import `{useOptions, withRedux}` from `@snek-at/jaen-pages` once you have done that you can use the boolean `isEditing` to set the display of your component to none if the administrator of the page is editing it.
+First you are required to import `{useOptions, withRedux}` from `@snek-at/jaen-pages` once you have done that you can use the boolean `isEditing` to set the display of your component to none if the administrator of the page isn't editing it.
 
 Once you are finished building your component you have to pass it to the withRedux function so that it has access to the useOptions hook before exporting it.
 
