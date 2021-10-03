@@ -23,6 +23,7 @@ export default withRedux(HiddenComponent)
 ```
 
 First you are required to import `{useOptions, withRedux}` from `@snek-at/jaen-pages` once you have done that you can use the boolean `isEditing` to set the display of your component to none if the administrator of the page is editing it.
+
 Once you are finished building your component you have to pass it to the withRedux function so that it has access to the useOptions hook before exporting it.
 
 ### LightBox
@@ -88,4 +89,5 @@ We also get our isEditing boolean from the useOptions hook and we define toggleP
 
 Now we use our styled Box and wrap the children (an ImageField) in it.
 Next a Chakar UI modal is used in order to display the onClick(full view) image.
+
 In the end we export the LightBox after passing it to the withRedux function.
