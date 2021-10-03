@@ -1,5 +1,31 @@
 Sometimes you will encounter a problem that can only be solved by having different behavior when the user is editing the page. For this use case Jaen offers up a solution in the form of useOptions and withRedux.
 
+### Simple hidden TextField
+
+```javascript
+import {fields, useOptions, withRedux} from '@snek-at/jaen-pages'
+import {Box} from '@chakra-ui/react'
+
+const HiddenComponent = () => {
+  const {isEditing} = useOptions()
+  return(
+    <Box display={isEditing ? 'static' : 'none'}>
+      <fields.TextField 
+        fieldName="supersecret"
+        initValue="<p>I'm Hidden</p>"
+        rtf={false}
+      />
+    </Box>
+  )
+}
+
+export default withRedux(HiddenComponent)
+```
+
+First you are required to import `{useOptions, withRedux}` from `@snek-at/jaen-pages` once you have done that you can use the boolean `isEditing` to set the display of your component to none if the administrator of the page is editing it.
+Once you are finished building your component you have to pass it to the withRedux function so that it has access to the useOptions hook before exporting it.
+
+### LightBox
 For this example we will use the Chakra-UI Jaen Lightbox from our [advanced snippets](https://github.com/snek-at/jaen/wiki/Advanced-Snippets).
 
 ```javascript
@@ -54,7 +80,10 @@ export default withRedux(LightBox)
 
 Confused? Don't worry we will look through the example in more detail.
 
-To build components with different onEdit behavior you first have to import `useOptions` and `withRedux` from `'@snek-at/jaen-pages'`.
-
-Next we define the props and add some styling using Emotion before we get to the next line that is important to us `const {isEditing} = useOptions()`.
-Here we get the current editing status in the form of a boolean. After this we have some stuff not that important to this guide before we come to the export statement. It is important to pass the component to the `withRedux` function before exporting it because otherwise it wont have access to the isEditing boolean we got from useOptions.
+After the imports in which `withRedux` and `useOptions` are again included we start by defining our props. Because the previewImage prop is a ImageField we have to set it to React.ReactNode.
+Next we use Emotion to style our image. In this case we define the cursor the be 'normal' if someone is editing and to be 'zoom-in' otherwise. We also define a filter for the image for the enduser scenario (we increase the brightness of the image).
+After the styling the [Chakra UI useDisclosure](https://chakra-ui.com/docs/hooks/use-disclosure) hook is used.
+We also get our isEditing boolean from the useOptions hook and we define togglePreview to only toggle the state of isOpen when isEditing is false.
+Now we use our styled Box and wrap the children (an ImageField) in it.
+Next a Chakar UI modal is used in order to display the onClick(full view) image.
+In the end we export the LightBox after passing it to the withRedux function.
