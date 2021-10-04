@@ -1,14 +1,14 @@
 # [English](https://github.com/snek-at/jaen/wiki) 
 <details>
-<summary>Documentation</summary>
-<ul>  
-  <li><a href="https://github.com/snek-at/jaen/wiki/TextField">TextField</a></li>
-  <li><a href="https://github.com/snek-at/jaen/wiki/ImageField">ImageField</a></li>
-  <li><a href="https://github.com/snek-at/jaen/wiki/IndexField">IndexField</a></li>
-  <li><a href="https://github.com/snek-at/jaen/wiki/ChoiceField">ChoiceField</a></li>
-  <li><a href="https://github.com/snek-at/jaen/wiki/Blocks">Block</a></li>
-  <li><a href="https://github.com/snek-at/jaen/wiki/BlockContainer">BlockContainer</a></li>
-</ul>
+  <summary>Documentation</summary>
+  <ul>  
+    <li><a href="https://github.com/snek-at/jaen/wiki/TextField">TextField</a></li>
+    <li><a href="https://github.com/snek-at/jaen/wiki/ImageField">ImageField</a></li>
+    <li><a href="https://github.com/snek-at/jaen/wiki/IndexField">IndexField</a></li>
+    <li><a href="https://github.com/snek-at/jaen/wiki/ChoiceField">ChoiceField</a></li>
+    <li><a href="https://github.com/snek-at/jaen/wiki/Blocks">Block</a></li>
+    <li><a href="https://github.com/snek-at/jaen/wiki/BlockContainer">BlockContainer</a></li>
+  </ul>
 </details>
 
 ## Tutorials
