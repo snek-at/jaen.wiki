@@ -46,6 +46,25 @@ export default Component
 | :-------: | :----: | ------------------------------------------------------------------------------------ |
 |   page    | object | Mit page erhalten Sie die Seitendaten mit den Unterseiten in der Form eines Objekts. |
 
+Das Page Objekt schaut so aus: <br>
+──**page** <br>
+  ├── **children** <br>
+  ├── **fields** <br>
+  │   ├── **your** <br>
+  │   ├── **fields** <br>
+  │   └── **here** <br>
+  ├── **images** <br>
+  ├── **pageMetaData** <br>
+  │   ├── canonical <br>
+  │   ├── datePublished <br>
+  │   ├── description <br>
+  │   ├── image <br>
+  │   ├── isBlogPost <br>
+  │   └── title <br>
+  ├── **parent** <br>
+  ├── path <br>
+  ├── slug <br>
+  └── template <br>
 ## Code Sandbox
 
 WIP
