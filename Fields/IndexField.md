@@ -46,7 +46,27 @@ export default Component
 | :------: | :----: | --------------------------------------------------------------------------------------- |
 |   page   | object | The page property gives you the page data including childpages in the form of an object |
 
-The page property looks like this:
+The page property looks like this: <br>
+──**page** <br>
+  ├── **children** <br>
+  ├── **fields** <br>
+  │   ├── **your** <br>
+  │   ├── **fields** <br>
+  │   └── **here** <br>
+  ├── **images** <br>
+  ├── **pageMetaData** <br>
+  │   ├── canonical <br>
+  │   ├── datePublished <br>
+  │   ├── description <br>
+  │   ├── image <br>
+  │   ├── isBlogPost <br>
+  │   └── title <br>
+  ├── **parent** <br>
+  ├── path <br>
+  ├── slug <br>
+  └── template <br>
+
+
 
 ## Code Sandbox
 
