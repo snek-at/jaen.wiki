@@ -46,6 +46,8 @@ export default Component
 | :------: | :----: | --------------------------------------------------------------------------------------- |
 |   page   | object | The page property gives you the page data including childpages in the form of an object |
 
+The page property looks like this:
+
 ## Code Sandbox
 
 WIP
